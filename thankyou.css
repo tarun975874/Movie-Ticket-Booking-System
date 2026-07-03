@@ -1,0 +1,85 @@
+body{
+    text-align: center;
+    justify-content: center;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+div{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+display: flex;
+flex-direction: column;
+margin-top: 20px;
+
+}
+
+.thankyou-container{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1{
+    color: #4caf50;
+}
+
+p{
+    font-size: 18px;
+    color: black;
+}
+
+h2{
+    color: black;
+    font-weight: bold;
+}
+
+button{
+    color: white;
+    background-color: green;
+    padding: 5px;
+    width: 200px;
+    margin-left: 150px;
+}
+
+.review-section{
+    margin-top: 20px;
+    text-align: center;
+}
+
+textarea{
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #b4b0b0;
+    border-radius: 6px;
+
+}
+
+button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #4caf50;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #45a049;
+
+}
+
+input{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
